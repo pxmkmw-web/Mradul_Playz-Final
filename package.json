@@ -1,0 +1,18 @@
+{
+  "name": "discord-allrounder-bot",
+  "version": "1.0.0",
+  "description": "All-rounder moderation/utility Discord bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "sql.js": "^1.10.3",
+    "mongodb": "^6.13.0",
+    "dotenv": "^16.4.5",
+    "ms": "^2.1.3"
+  }
+}
